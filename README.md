@@ -1,7 +1,6 @@
 
 <div align="left">
   <img src="https://img.shields.io/badge/TravelMate--Agentic--AI--Planner-Agentic%20LLM-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Contributors-5-brightgreen?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Frameworks-LangChain%20%7C%20HuggingFace%20%7C%20Streamlit-orange?style=for-the-badge" />
 </div>
 
