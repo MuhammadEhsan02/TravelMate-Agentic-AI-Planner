@@ -1,13 +1,14 @@
 
 <div align="left">
-  <img src="https://img.shields.io/badge/AI%20Travel%20Planner-Agentic%20LLM-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TravelMate--Agentic--AI--Planner-Agentic%20LLM-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Contributors-5-brightgreen?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Frameworks-LangChain%20%7C%20HuggingFace%20%7C%20Streamlit-orange?style=for-the-badge" />
 </div>
 
+
 ## TravelMate-Agentic-AI-Planner
 
-> **An extensive capstone project for The School of AI's ERA-V3 course, combining custom LLM training, image-based geolocation, and agentic AI for personalized travel planning.**
+> **An open-source project combining custom LLM training, image-based geolocation, and agentic AI for personalized travel planning.**
 
 ---
 
@@ -64,7 +65,7 @@ graph TD
 ## 📁 Project Directory Structure
 
 ```text
-ERAV3-CapstoneProject/
+TravelMate-Agentic-AI-Planner/
 ├── agentic_ai/
 │   ├── app.py
 │   ├── run_app.py
@@ -137,7 +138,7 @@ ERAV3-CapstoneProject/
 ### 1. Clone the Repository
 ```bash
 git clone <repository-url>
-cd ERAV3-CapstoneProject
+cd TravelMate-Agentic-AI-Planner
 ```
 
 ### 2. Environment Setup
@@ -168,7 +169,7 @@ python geoclip_api/api-gpu.py
 python agentic_ai/start.py
 ```
 
-> The Agentic AI app will connect to both APIs and launch the full-stack application.
+> The TravelMate-Agentic-AI-Planner app will connect to both APIs and launch the full-stack application.
 
 ---
 
